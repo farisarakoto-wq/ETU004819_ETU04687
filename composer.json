@@ -1,0 +1,7 @@
+{
+    "name": "cooperative/livraison-moto",
+    "description": "Application de gestion d'une cooperative de livraison a moto",
+    "require": {
+        "mikecao/flight": "^1.3"
+    }
+}

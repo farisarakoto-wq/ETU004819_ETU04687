@@ -1,0 +1,63 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #263238;
+}
+
+.menu {
+    background-color: #164e63;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu h2 {
+    margin: 0;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+}
+
+.contenu {
+    width: 85%;
+    margin: 40px auto;
+}
+
+.bienvenue,
+.connexion {
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+.bienvenue h1 {
+    color: #164e63;
+}
+
+.connexion {
+    margin-top: 25px;
+}
+
+.succes {
+    color: green;
+}
+
+.erreur {
+    color: red;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    color: #64748b;
+}
